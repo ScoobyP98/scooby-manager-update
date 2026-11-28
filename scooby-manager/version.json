@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "1.0.0",
-  "pkg_version": "01.58",
+  "version": "1.0.2",
+  "pkg_version": "01.61",
   "title_id": "SCBY00001",
   "content_id": "IV0000-SCBY00001_00-SCOOBYOP00000000",
-  "package_url": "https://scoobyp98.github.io/scooby-manager-update/scooby-manager/packages/Scooby-PS4-Manager-01.58-a00ff70dbe27.pkg",
-  "sha256": "a00ff70dbe27cae079ebdb70ddcdccddbde8a3229ee86f6c219711e5f3142113",
-  "bytes": 33685504,
+  "package_url": "https://scoobyp98.github.io/scooby-manager-update/scooby-manager/packages/Scooby-PS4-Manager-01.61-62ac3b5ff6f8.pkg",
+  "sha256": "62ac3b5ff6f843c7ec68a5bbb1cef138550072b1f3179a800d105eba13ff0500",
+  "bytes": 50987008,
   "force_update": false,
   "minimum_version": "1.0.0",
-  "notes": "Scooby Manager 1.0.0 (PKG 01.58) adds media and package previews, compact transfer dialogs, and improvements to File Explorer, Games/Apps and PKG Installer."
+  "notes": "Scooby Manager v1.0.2 improves folder right-click and Square actions, refreshes Games/Apps when extended storage changes, and updates the browser, downloads, PKG picker and Russian keyboard input."
 }
