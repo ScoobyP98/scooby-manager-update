@@ -5,7 +5,7 @@
     {
       "id": "r6",
       "name": "Rainbow Six Siege",
-      "configured_version": "1.0.3",
+      "configured_version": "1.0.4",
       "available": true,
       "version_url": "https://scoobyp98.github.io/scooby-manager-update/games/r6/version.json",
       "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/r6/downloads/catalog.json"
