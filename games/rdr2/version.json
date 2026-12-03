@@ -3,36 +3,36 @@
   "platform": "ps4",
   "game": "rdr2",
   "product": "ScoobyRDR2",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "channel": "beta",
   "title_id": "CUSA08519",
   "app_version": "01.32",
   "stable_release_ready": false,
   "on_console_tested": false,
-  "url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/sprx/1.1.1/5c60522c77cd/ScoobyRDR2.sprx",
-  "bytes": 7132928,
-  "sha256": "5c60522c77cd08a270482cd9d6127b01c9b7ec26610a9bc35b780dde23e9c590",
+  "url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/sprx/1.1.2/fc07ef59b0cb/ScoobyRDR2.sprx",
+  "bytes": 7149392,
+  "sha256": "fc07ef59b0cb06360e67b9d643a545abb48225a734b43d549233724b8dd86631",
   "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/downloads/catalog.json",
   "files": [
     {
       "name": "ScoobyRDR2.sprx",
-      "bytes": 7132928,
-      "sha256": "5c60522c77cd08a270482cd9d6127b01c9b7ec26610a9bc35b780dde23e9c590",
-      "url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/sprx/1.1.1/5c60522c77cd/ScoobyRDR2.sprx"
+      "bytes": 7149392,
+      "sha256": "fc07ef59b0cb06360e67b9d643a545abb48225a734b43d549233724b8dd86631",
+      "url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/sprx/1.1.2/fc07ef59b0cb/ScoobyRDR2.sprx"
     },
     {
       "name": "ScoobyPS4-Resources.zip",
-      "sha256": "73665cb0ea8e1d4b5ff935b8c3b5a159b22210abb344fc45633b5368fcd15ee7",
+      "sha256": "d41b444d1187eb52baa60bf3d78b35ec8ab83a9c3169a8b5ec73dce37e54265b",
       "bytes": 552760,
-      "url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/sprx/1.1.1/5c60522c77cd/ScoobyPS4-Resources.zip"
+      "url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/sprx/1.1.2/fc07ef59b0cb/ScoobyPS4-Resources.zip"
     },
     {
       "name": "ScoobyRDR2-PS4.zip",
-      "bytes": 4323025,
-      "sha256": "03d2d40bce8a44b22baea2c7ca4aab7966efa2c533b0fcd6ffad72ed5c7b246b",
-      "url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/sprx/1.1.1/5c60522c77cd/ScoobyRDR2-PS4.zip"
+      "bytes": 4328106,
+      "sha256": "d6f527e38f0945a8f6ac61196eb77a51c842d66e5952c9728b0ae565fbc14cee",
+      "url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/sprx/1.1.2/fc07ef59b0cb/ScoobyRDR2-PS4.zip"
     }
   ],
-  "minimum_version": "1.1.1",
-  "version_label": "1.1.1 Beta"
+  "minimum_version": "1.1.2",
+  "version_label": "1.1.2 Beta"
 }
