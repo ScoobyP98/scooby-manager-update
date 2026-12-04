@@ -5,7 +5,7 @@
     {
       "id": "r6",
       "name": "Rainbow Six Siege",
-      "configured_version": "1.0.4",
+      "configured_version": "1.0.5",
       "available": true,
       "version_url": "https://scoobyp98.github.io/scooby-manager-update/games/r6/version.json",
       "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/r6/downloads/catalog.json",
@@ -23,7 +23,7 @@
     {
       "id": "gta5",
       "name": "Grand Theft Auto V",
-      "configured_version": "1.0.0",
+      "configured_version": "1.0.1",
       "available": true,
       "version_url": "https://scoobyp98.github.io/scooby-manager-update/games/gta5/version.json",
       "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/gta5/downloads/catalog.json",
@@ -32,7 +32,7 @@
     {
       "id": "overwatch",
       "name": "Overwatch",
-      "configured_version": "1.0.0",
+      "configured_version": "1.0.1",
       "available": true,
       "version_url": "https://scoobyp98.github.io/scooby-manager-update/games/overwatch/version.json",
       "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/overwatch/downloads/catalog.json",
@@ -41,7 +41,7 @@
     {
       "id": "fortnite",
       "name": "Fortnite",
-      "configured_version": "1.0.0",
+      "configured_version": "1.0.1",
       "available": true,
       "version_url": "https://scoobyp98.github.io/scooby-manager-update/games/fortnite/version.json",
       "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/fortnite/downloads/catalog.json",
